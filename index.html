@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Photographer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>📸 Nature Photographer</h1>
+        <p>Explore nature without disturbing the animals!</p>
+
+        <div class="hud">
+            <span>Level: <b id="level">1</b></span>
+            <span>Score: <b id="score">0</b></span>
+            <span>Time: <b id="timer">Unlimited</b></span>
+        </div>
+
+        <canvas id="gameCanvas" width="850" height="500"></canvas>
+
+        <div id="message">
+            Reach all observation points without disturbing animals!
+        </div>
+
+        <div class="controls">
+            <p>🎮 Controls: Arrow Keys / WASD to Move</p>
+            <button onclick="restartGame()">Restart Game</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
