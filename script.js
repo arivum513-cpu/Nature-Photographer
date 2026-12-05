@@ -48,15 +48,14 @@ function setupLevel() {
 }
 
 document.addEventListener("keydown", function(e) {
-  keys[e.key.toLowerCase()] = true;
-
+keys[e.key.startsWith("Arrow") ? e.key : e.key.toLowerCase()] = true;
   if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key)) {
     e.preventDefault();
   }
 });
 
 document.addEventListener("keyup", function(e) {
-  keys[e.key.toLowerCase()] = false;
+  keys[e.key.startsWith("Arrow") ? e.key : e.key.toLowerCase()] = false;
 });
 
 function distance(a, b) {
