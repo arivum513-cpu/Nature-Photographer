@@ -123,7 +123,8 @@ animal.y = Math.max(20, Math.min(canvas.height - 20, animal.y));
       point.done = true;
       score += 100;
       scoreText.textContent = score;
-      message.textContent = "Great shot! +100 points";
+      const remaining = points.filter(p => !p.done).length;
+message.textContent = "Great shot! +100 points | " + remaining + " spots left";
       
     }
   });
