@@ -69,6 +69,9 @@ function update(dt) {
   if (level === 2) {
     timeLeft -= dt;
     timerText.textContent = Math.max(0, Math.ceil(timeLeft)) + "s";
+    if (timeLeft <= 10 && timeLeft > 0) {
+  message.textContent = "Hurry! Only " + Math.ceil(timeLeft) + " seconds left!";
+}
 
     if (timeLeft <= 0) {
       endGame(false);
