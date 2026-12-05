@@ -57,3 +57,7 @@ button {
     font-size: 16px;
     margin-top: 12px;
 }
+/* Smooth game page appearance */
+html {
+    scroll-behavior: smooth;
+}
