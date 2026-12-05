@@ -76,10 +76,12 @@ function update(dt) {
     }
   }
 
-  if (keys.ArrowUp || keys.w) player.y -= player.speed;
-  if (keys.ArrowDown || keys.s) player.y += player.speed;
-  if (keys.ArrowLeft || keys.a) player.x -= player.speed;
-  if (keys.ArrowRight || keys.d) player.x += player.speed;
+  const moveAmount = player.speed * dt * 60;
+
+if (keys.ArrowUp || keys.w) player.y -= moveAmount;
+if (keys.ArrowDown || keys.s) player.y += moveAmount;
+if (keys.ArrowLeft || keys.a) player.x -= moveAmount;
+if (keys.ArrowRight || keys.d) player.x += moveAmount;
 
 player.x = Math.max(player.size / 2, Math.min(canvas.width - player.size / 2, player.x));
   player.y = Math.max(player.size / 2, Math.min(canvas.height - player.size / 2, player.y));
