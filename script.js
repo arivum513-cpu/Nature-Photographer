@@ -14,7 +14,7 @@ let gameWon = false;
 let levelChanging = false;
 let lastTime = 0;
 
-const player = { x: 60, y: 60, size: 22, speed: 3 };
+const player = { x: 60, y: 60, size: 22, speed: 4 };
 let keys = {};
 let points = [];
 let animals = [];
