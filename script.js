@@ -89,9 +89,8 @@ if (keys.ArrowRight || keys.d) player.x += moveAmount;
 player.x = Math.max(player.size / 2, Math.min(canvas.width - player.size / 2, player.x));
   player.y = Math.max(player.size / 2, Math.min(canvas.height - player.size / 2, player.y));
   animals.forEach(animal => {
-    animal.x += animal.dx;
-    animal.y += animal.dy;
-
+animal.x += animal.dx * dt * 60;
+animal.y += animal.dy * dt * 60;
     if (animal.x < 20 || animal.x > canvas.width - 20) animal.dx *= -1;
     if (animal.y < 20 || animal.y > canvas.height - 20) animal.dy *= -1;
 
