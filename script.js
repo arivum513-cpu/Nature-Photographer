@@ -30,7 +30,7 @@ function setupLevel() {
   ];
 
   animals = [
-    { x: 250, y: 220, dx: 1.2, dy: 0.7 },
+    { x: 250, y: 220, dx: 1.5, dy: 0.9 },
     { x: 620, y: 340, dx: -1, dy: 0.8 }
   ];
 
