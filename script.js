@@ -93,6 +93,8 @@ animal.x += animal.dx * dt * 60;
 animal.y += animal.dy * dt * 60;
     if (animal.x < 20 || animal.x > canvas.width - 20) animal.dx *= -1;
     if (animal.y < 20 || animal.y > canvas.height - 20) animal.dy *= -1;
+    animal.x = Math.max(20, Math.min(canvas.width - 20, animal.x));
+animal.y = Math.max(20, Math.min(canvas.height - 20, animal.y));
 
     if (distance(player, animal) < 35) {
       endGame(false);
