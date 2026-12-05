@@ -119,6 +119,8 @@ player.x = Math.max(player.size / 2, Math.min(canvas.width - player.size / 2, pl
       point.done = true;
       score += 100;
       scoreText.textContent = score;
+      message.textContent = "Great shot! +100 points";
+      
     }
   });
 
