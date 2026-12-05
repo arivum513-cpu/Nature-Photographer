@@ -238,3 +238,4 @@ function restartGame() {
 
 setupLevel();
 requestAnimationFrame(gameLoop);
+console.log("📸 Nature Photographer game started!");
