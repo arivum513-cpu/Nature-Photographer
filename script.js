@@ -81,9 +81,8 @@ function update(dt) {
   if (keys.ArrowLeft || keys.a) player.x -= player.speed;
   if (keys.ArrowRight || keys.d) player.x += player.speed;
 
-  player.x = Math.max(12, Math.min(canvas.width - 12, player.x));
-  player.y = Math.max(12, Math.min(canvas.height - 12, player.y));
-
+player.x = Math.max(player.size / 2, Math.min(canvas.width - player.size / 2, player.x));
+  player.y = Math.max(player.size / 2, Math.min(canvas.height - player.size / 2, player.y));
   animals.forEach(animal => {
     animal.x += animal.dx;
     animal.y += animal.dy;
